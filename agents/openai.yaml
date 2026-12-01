@@ -1,0 +1,5 @@
+interface:
+  display_name: 'CalcInst Design'
+  short_description: 'Diseno claro, accesible y fluido'
+  brand_color: '#F5B72B'
+  default_prompt: 'Usa $calcinst-design para pulir esta interfaz conservando su identidad y funcionalidad.'
